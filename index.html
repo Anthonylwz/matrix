@@ -1,552 +1,207 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-PE">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matrix - Tecnología y Servicios</title>
-    <meta name="description" content="Matrix: Tu tienda de tecnología en Perú. Encuentra Laptops, Computadoras, Celulares, Cámaras de seguridad, accesorios, servicios técnicos y más.">
-    <link rel="stylesheet" href="style.css">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Matrix Tecnología",
-      "url": "https://www.matrix.com.pe",
-      "logo": "images/laptop asus.jpjg",
-      "contactPoint": {"@type": "ContactPoint", "telephone": "+51-1-456-7890", "contactType": "Customer Service"},
-      "address": {"@type": "PostalAddress", "streetAddress": "Av. Garcilaso de la Vega 1348, Tienda 1A-123, CyberPlaza", "addressLocality": "Lima", "addressCountry": "PE"}
-    }
-    </script>
-    <script type="application/ld+json">
-    { "@context": "https://schema.org", "@type": "WebSite", "url": "https://www.matrix.com.pe", "potentialAction": {"@type": "SearchAction", "target": "https://www.matrix.com.pe/buscar?q={search_term_string}", "query-input": "required name=search_term_string"} }
-    </script>
-    </head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matrix | Tecnología y servicios en Lima</title>
+<meta name="description" content="Tienda de tecnología en CyberPlaza, Lima: laptops, computadoras, celulares, cámaras de seguridad, accesorios gamer y servicio técnico. Pide por WhatsApp.">
+<meta name="theme-color" content="#eceef1">
+<meta property="og:title" content="Matrix | Tecnología y servicios en Lima">
+<meta property="og:description" content="Laptops, celulares, cámaras de seguridad, equipos gamer y servicio técnico en CyberPlaza, Lima.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:url" content="https://anthonylwz.github.io/matrix/">
+<meta property="og:image" content="https://anthonylwz.github.io/matrix/imagenes/web/pc-gamer.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="preload" as="image" href="imagenes/web/hero-laptop.webp">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Antes de pintar: evita el parpadeo entre tema claro y oscuro.
+  (function () {
+    var t; try { t = localStorage.getItem('tema'); } catch (e) {}
+    document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  })();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ElectronicsStore","name":"Matrix Tecnología","url":"https://anthonylwz.github.io/matrix/","image":"https://anthonylwz.github.io/matrix/imagenes/web/pc-gamer.webp","telephone":"+51-1-456-7890","email":"ventas@matrix.com.pe","address":{"@type":"PostalAddress","streetAddress":"Av. Garcilaso de la Vega 1348, Tienda 1A-123, CyberPlaza","addressLocality":"Lima","postalCode":"15001","addressCountry":"PE"}}
+</script>
+</head>
 <body>
+<svg width="0" height="0" class="oculto" aria-hidden="true"><defs>
+  <symbol id="i-buscar" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+  <symbol id="i-carrito" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11.2a1.5 1.5 0 0 0 1.5 1.2h8.2a1.5 1.5 0 0 0 1.5-1.2L20.5 8H6.3"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></symbol>
+  <symbol id="i-corazon" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9-9.2C1.900 7.300 4 4.500 7 4.500c2.200 0 3.900 1.200 5 3 1.100-1.800 2.800-3 5-3 3 0 5.100 2.800 4 6.300C19.500 15.400 12 20 12 20z"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></symbol>
+  <symbol id="i-luna" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></symbol>
+  <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-mas" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-menos" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-basura" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.500h6V7M6.500 7l1 12.500h9l1-12.500M10 11v5M14 11v5"/></symbol>
+  <symbol id="i-comparar" viewBox="0 0 24 24"><path d="M8 4v16M16 4v16M4 8l4-4 4 4M12 16l4 4 4-4"/></symbol>
+  <symbol id="i-compartir" viewBox="0 0 24 24"><path d="M12 15V3.500M8 7l4-4 4 4M5 12v7.500h14V12"/></symbol>
+  <symbol id="i-pausa" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.500v13l10.500-6.500z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+  <symbol id="i-etiqueta" viewBox="0 0 24 24"><path d="M3.500 12V4.500a1 1 0 0 1 1-1H12l8.500 8.500-8.500 8.500z"/><circle cx="8" cy="8" r="1.300"/></symbol>
+  <symbol id="i-rejilla" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M5 3.500h4l1.500 5-2.300 1.700a12 12 0 0 0 5.600 5.600l1.700-2.300 5 1.500v4a1.500 1.500 0 0 1-1.500 1.500A15.500 15.500 0 0 1 3.500 5 1.500 1.500 0 0 1 5 3.500z"/></symbol>
+  <symbol id="i-correo" viewBox="0 0 24 24"><path d="M3.500 5.500h17v13h-17zM4 6l8 7 8-7"/></symbol>
+  <symbol id="i-copiar" viewBox="0 0 24 24"><path d="M8.500 8.500h11v11h-11zM15.500 8.500v-4h-11v11h4"/></symbol>
+  <symbol id="i-llave" viewBox="0 0 24 24"><path d="M14.500 6.500a4.500 4.500 0 0 1 6-2.500l-3 3 .5 2 2 .5 3-3a4.500 4.500 0 0 1-6.300 5.300L8 20.500a2 2 0 0 1-3.500-3.200l9.200-8.300a4.500 4.500 0 0 1 .8-2.500z" transform="translate(-1.500)"/></symbol>
+  <symbol id="i-camara" viewBox="0 0 24 24"><path d="m4 9 12.500-4.500 3 7.500L7 16.500zM8.500 16v4.500H4M19.500 9l2-.700"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.500 9.500a14 14 0 0 1 19 0M5.800 13a9 9 0 0 1 12.400 0M9 16.400a4.500 4.500 0 0 1 6 0"/><circle cx="12" cy="19.500" r=".8"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><path d="M6.500 6.500h11v11h-11zM10 10h4v4h-4zM9.500 3v3.500M14.500 3v3.500M9.500 17.500V21M14.500 17.500V21M3 9.500h3.500M3 14.500h3.500M17.500 9.500H21M17.500 14.500H21"/></symbol>
+  <symbol id="i-disco" viewBox="0 0 24 24"><path d="M4 13.500 6.500 5h11l2.500 8.500V19H4zM4 13.500h16"/><circle cx="16.500" cy="16.300" r=".7"/></symbol>
+  <symbol id="i-charla" viewBox="0 0 24 24"><path d="M4 4.500h16v11.500H11l-4.500 4v-4H4zM8 9h8M8 12h5"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.500 20.500 4.800 16A8.500 8.500 0 1 1 8 19.200zM9 8.500c-.8 2.800 3.200 6.800 6.300 6.600l.9-1.700-2.200-1.200-1 .9c-1-.4-1.800-1.200-2.200-2.200l.9-1-1-2.200z"/></symbol>
+</defs></svg>
 
-    <header class="main-header">
-        <a href="/" class="logo">
-            <img src="imagenes/laptop asus.jpg" alt="Matrix Logo" style="height: 40px; margin-right: 10px; vertical-align: middle;"> <span style="vertical-align: middle;">Matrix</span>
-        </a>
-        <form class="search-container" role="search" id="searchForm"> <label for="searchCategoryHeader" class="visually-hidden">Categoría</label>
-            <select id="searchCategoryHeader" name="categoria">
-                <option value="all">Todas</option>
-                <option value="laptops">Laptops</option>
-                <option value="computadoras">Computadoras</option>
-                <option value="celulares">Celulares</option>
-                <option value="camaras">Cámaras</option>
-                <option value="accesorios">Accesorios</option>
-                <option value="gamer">Gamer</option>
-                <option value="servicios">Servicios</option>
-                </select>
-            <label for="searchInputHeader" class="visually-hidden">Buscar</label>
-            <input type="search" id="searchInputHeader" name="q" placeholder="Buscar...">
-            <button type="submit" class="search-btn" aria-label="Buscar">🔍</button>
-        </form>
-        <div class="header-actions">
-             <div class="cart-icon-wrapper">
-                 <button class="action-btn cart-btn" id="cart-icon-btn" aria-label="Carrito de compras" aria-haspopup="true" aria-expanded="false" aria-controls="cartDropdown">
-                     🛒<span class="cart-count">0</span>
-                 </button>
-                 <div class="cart-dropdown" id="cartDropdown" aria-labelledby="cart-heading">
-                    <h3 id="cart-heading" class="cart-header"> Mi Carrito (<span class="cart-count">0</span>) </h3>
-                    <div class="cart-items" id="cartItemsContainer"> <p class="empty-cart-message">Tu carrito está vacío</p> </div>
-                    <div class="cart-footer">
-                        <div class="cart-total"><span>Total:</span> <span id="cartTotal">S/0.00</span></div>
-                        <button class="checkout-btn" id="checkoutBtn" disabled>PROCEDER AL PAGO</button>
-                    </div>
-                 </div>
-             </div>
-        </div>
-    </header>
+<a class="saltar" href="#catalogo">Saltar al catálogo</a>
 
-    <nav class="main-nav" aria-label="Categorías principales">
-        <div class="container">
-             <ul class="main-menu" role="menubar">
-                 <li role="none"><a role="menuitem" href="/">Inicio</a></li>
-                 <li role="none" class="has-submenu"> <a role="menuitem" href="/productos" aria-haspopup="true" aria-expanded="false">Productos</a>
-                     <ul class="submenu" role="menu">
-                         <li role="none"><a role="menuitem" href="/productos?categoria=laptop">Laptop</a></li>
-                         <li role="none"><a role="menuitem" href="/productos?categoria=computadora">Computadora</a></li>
-                         <li role="none"><a role="menuitem" href="/productos?categoria=celular">Celular</a></li>
-                         <li role="none"><a role="menuitem" href="/productos?categoria=camaras">Cámaras de Seguridad</a></li>
-                         <li role="none"><a role="menuitem" href="/productos?categoria=accesorios">Accesorios</a></li>
-                         <li role="none"><a role="menuitem" href="/productos?categoria=gamer">Gamer</a></li>
-                     </ul>
-                 </li>
-                  <li role="none" class="has-submenu"> <a role="menuitem" href="/servicios" aria-haspopup="true" aria-expanded="false">Servicios</a>
-                     <ul class="submenu" role="menu">
-                           <li role="none"><a role="menuitem" href="/servicios?tipo=tecnico">Servicio Técnico</a></li>
-                           <li role="none"><a role="menuitem" href="/servicios?tipo=instalacion-camaras">Instalación de Cámaras</a></li>
-                           <li role="none"><a role="menuitem" href="/servicios?tipo=instalacion-redes">Instalación de Redes</a></li>
-                     </ul>
-                 </li>
-                 <li role="none"><a role="menuitem" href="#ofertas">Ofertas</a></li>
-                 <li role="none"><a role="menuitem" href="/contacto">Contacto</a></li>
-                 </ul>
-        </div>
-    </nav>
-
-    <main>
-        <section class="promo-carousel" id="promo-carousel" aria-roledescription="Carrusel" aria-label="Promociones">
-            <div class="promo-carousel-inner">
-                <div class="promo-carousel-slide"><img src="imagenes/laptop asus.jpg" alt="Oferta en Laptops Core i7"></div>
-                 <div class="promo-carousel-slide"><img src="imagenes/ip cam.jpg" alt="Promoción Cámaras IP 4K"></div>
-                 <div class="promo-carousel-slide"><img src="imagenes/s25.png" alt="Nuevos Celulares Gama Alta"></div>
-                 <div class="promo-carousel-slide"><img src="imagenes/teclado promo.webp" alt="Accesorios Gamer con RGB"></div>
-            </div>
-            <button class="carousel-control carousel-prev" aria-label="Anterior">❮</button>
-            <button class="carousel-control carousel-next" aria-label="Siguiente">❯</button>
-            <div class="carousel-dots" id="promo-carousel-dots" role="tablist">
-                </div>
-        </section>
-
-        <section class="category-nav-section container">
-             <h2 class="visually-hidden">Navegación Rápida por Categorías</h2>
-             <div class="category-nav" id="category-nav-buttons">
-                <button data-category="all" class="active">Todas</button>
-                <button data-category="laptop">Laptops</button>
-                <button data-category="computadora">Computadoras</button>
-                <button data-category="celular">Celulares</button>
-                <button data-category="camaras">Cámaras</button>
-                <button data-category="accesorios">Accesorios</button>
-                <button data-category="gamer">Gamer</button>
-                <button data-category="servicios">Servicios</button>
-                </div>
-        </section>
-
-        <section id="ofertas" class="section-padding container" aria-labelledby="ofertas-title">
-            <h2 id="ofertas-title" class="section-title">🔥 Ofertas Destacadas</h2>
-            <div class="product-grid" id="ofertas-grid">
-                 <article class="product-card" data-product-id="kit-4-cam-dvr-1tb" data-category="ofertas camaras kits" data-brand="Hikvision" data-price="799">
-                     <span class="badge offer-tag">OFERTA</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="imagenes/kit cam 1tb.avif" alt="Kit 4 Cámaras Hikvision con DVR 1TB" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                             <h3 class="product-title"><a href="#" class="view-details-btn">Kit 4 Cámaras Seguridad Hikvision + DVR 1TB</a></h3>
-                             <p class="product-subtitle">Protege tu hogar o negocio con este kit completo Full HD y disco duro incluido.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/799</span> <span class="old-price">S/999</span> </div>
-                     </div>
-                     <div class="product-actions">
-                         <button class="action-button view-details-btn">Ver Detalles</button>
-                         <button class="action-button add-cart-btn" data-product-id="kit-4-cam-dvr-1tb">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "kit-4-cam-dvr-1tb", "title": "Kit 4 Cámaras Seguridad Hikvision + DVR 1TB", "price": 799, "oldPrice": 999, "img": "imagenes/kit cam 1tb.avif", "description": "Sistema completo HD para vigilancia. Incluye 4 cámaras (2 domo, 2 bala), DVR de 4 canales y disco duro de 1TB Purple especial para videovigilancia.", "specs": ["Cámaras: 4 x 1080p", "DVR: 4 Canales + 1 IP", "Disco: 1TB Vigilancia", "Visión nocturna: 20m"], "thumbnails": ["imagenes/kit cam 1tb.avif","imagenes/kit cam 1tb.avif","imagenes/kit cam 1tb.avif"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="ssd-480gb" data-category="ofertas laptops accesorios almacenamiento" data-brand="Kingston" data-price="219">
-                     <span class="badge offer-tag">-21%</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="imagenes/kingston 480.jpg" alt="Disco Sólido SSD 480GB en Oferta" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                             <h3 class="product-title"><a href="#" class="view-details-btn">Disco Sólido SSD 480GB Kingston/WD</a></h3>
-                             <p class="product-subtitle">Acelera tu PC o Laptop con esta unidad de estado sólido SATA III de alta velocidad.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/219</span> <span class="old-price">S/279</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="ssd-480gb">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "ssd-480gb", "title": "Disco Sólido SSD 480GB Kingston/WD", "price": 219, "oldPrice": 279, "img": "imagenes/kingston 480.jpg", "description": "Aumenta drásticamente la velocidad de arranque y carga de programas. Ideal para actualizar equipos antiguos.", "specs": ["Capacidad: 480GB", "Interfaz: SATA III 6Gb/s", "Velocidad R/W: ~500/450 MB/s", "Formato: 2.5 pulgadas"], "thumbnails": ["/api/placeholder/80/80?text=SSD+Oferta"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="mouse-gamer-rgb" data-category="ofertas gamer accesorios" data-brand="Logitech" data-price="149">
-                     <span class="badge offer-tag">OFERTA</span> <span class="badge gamer-badge">GAMER</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="imagenes/logitexh 203.jpg" alt="Mouse Gamer Logitech G203 RGB Oferta" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                             <h3 class="product-title"><a href="#" class="view-details-btn">Mouse Gamer Logitech G203 LIGHTSYNC RGB</a></h3>
-                             <p class="product-subtitle">Sensor preciso de 8000 DPI, 6 botones programables e iluminación RGB personalizable.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/149</span> <span class="old-price">S/199</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="mouse-gamer-rgb">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "mouse-gamer-rgb", "title": "Mouse Gamer Logitech G203 LIGHTSYNC RGB", "price": 149, "oldPrice": 199, "img": "imagenes/logitexh 203.jpg", "description": "Diseño clásico y cómodo con rendimiento para juegos. Personaliza la iluminación RGB y asigna comandos a sus 6 botones.", "specs": ["Sensor: Óptico 8000 DPI", "Botones: 6 programables", "Iluminación: LIGHTSYNC RGB", "Conexión: USB"], "thumbnails": ["/api/placeholder/80/80?text=G203+1","/api/placeholder/80/80?text=G203+2"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="laptop-lenovo-ideapad3" data-category="ofertas laptop oficina" data-brand="Lenovo" data-price="1999">
-                     <span class="badge offer-tag">CYBER</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="imagenes/lenovo ryzen 5.webp" alt="Laptop Lenovo IdeaPad 3 14 Ryzen 5 Oferta" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                             <h3 class="product-title"><a href="#" class="view-details-btn">Laptop Lenovo IdeaPad 3 14" Ryzen 5 8GB 512GB SSD</a></h3>
-                             <p class="product-subtitle">Portátil ligero y potente para productividad diaria con procesador AMD Ryzen.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/1999</span> <span class="old-price">S/2499</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="laptop-lenovo-ideapad3">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "laptop-lenovo-ideapad3", "title": "Laptop Lenovo IdeaPad 3 14\" Ryzen 5 8GB 512GB SSD", "price": 1999, "oldPrice": 2499, "img": "imagenes/lenovo ryzen 5.webp", "description": "Laptop delgada y liviana con pantalla Full HD de 14 pulgadas, procesador AMD Ryzen 5 5500U, 8GB RAM y rápido SSD de 512GB.", "specs": ["Pantalla: 14\" FHD", "Procesador: AMD Ryzen 5 5500U", "RAM: 8GB DDR4", "Almacenamiento: 512GB SSD NVMe", "OS: Windows 11 Home"], "thumbnails": ["/api/placeholder/80/80?text=IdeaPad+1","/api/placeholder/80/80?text=IdeaPad+2"]}</script>
-                 </article>
-                 </div>
-        </section>
-
-         <section id="productos" class="section-padding container" aria-labelledby="productos-title">
-            <h2 id="productos-title" class="section-title">Nuestros Productos</h2>
-             <div class="product-filter-sort-bar">
-                <span id="product-count-display">Mostrando 0 productos</span>
-                <div class="sort-controls">
-                    <label for="sortOptions">Ordenar por:</label>
-                    <select id="sortOptions">
-                        <option value="default">Relevancia</option>
-                        <option value="price-asc">Precio: Menor a Mayor</option>
-                        <option value="price-desc">Precio: Mayor a Menor</option>
-                        <option value="name-asc">Nombre: A-Z</option>
-                         <option value="name-desc">Nombre: Z-A</option>
-                    </select>
-                </div>
-             </div>
-            <div class="product-grid" id="productos-grid">
-                <article class="product-card" data-product-id="cam-domo-hd" data-category="camaras hd" data-brand="Hikvision" data-price="199" data-name="Cámara Domo HD 1080p Interior">
-                     <a href="#" class="product-image-link view-details-btn"> <img src="imagenes/camara domo in.jpg" alt="Cámara Domo HD 1080p Interior" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Cámara Domo HD 1080p Interior</a></h3>
-                            <p class="product-subtitle">Vigilancia discreta y de alta definición para interiores, con visión nocturna.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/199</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="cam-domo-hd">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "cam-domo-hd", "title": "Cámara Domo HD 1080p Interior", "price": 199, "img": "/api/placeholder/400/320?text=Cam+Domo+HD", "description": "Cámara tipo domo plástica HD 1080p con lente de 2.8mm, ideal para oficinas y hogares. Visión nocturna IR hasta 20 metros.", "specs": ["Resolución: 2MP (1920x1080)", "Lente: 2.8mm", "Visión IR: 20m", "Tecnología: 4 en 1 (TVI/AHD/CVI/CVBS)"], "thumbnails": ["/api/placeholder/80/80?text=Cam+Domo"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="laptop-hp-15" data-category="laptop oficina" data-brand="HP" data-price="2499" data-name="Laptop HP 15.6 Core i5">
-                     <span class="badge new-badge">NUEVO</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="imagenes/hp i5 8gb.webp" alt="Laptop HP 15.6 pulgadas Core i5" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Laptop HP 15.6" Core i5 8GB RAM 256GB SSD</a></h3>
-                            <p class="product-subtitle">Equipo portátil versátil para trabajo y estudio, con almacenamiento rápido SSD.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/2499</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="laptop-hp-15">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "laptop-hp-15", "title": "Laptop HP 15.6\" Core i5 8GB RAM 256GB SSD", "price": 2499, "img": "/api/placeholder/400/320?text=Laptop+HP+15", "description": "Laptop HP con pantalla de 15.6 pulgadas, procesador Intel Core i5, 8GB de memoria RAM y disco sólido de 256GB para un rendimiento ágil.", "specs": ["Pantalla: 15.6\" HD", "Procesador: Intel Core i5 (11va Gen)", "RAM: 8GB DDR4", "Almacenamiento: 256GB SSD NVMe", "OS: Windows 11 Home"], "thumbnails": ["/api/placeholder/80/80?text=Laptop+HP+1","/api/placeholder/80/80?text=Laptop+HP+2"]}</script>
-                 </article>
-                  <article class="product-card" data-product-id="pc-gamer-amd" data-category="computadora gamer" data-brand="AMD" data-price="3599" data-name="PC Gamer AMD Ryzen 5 RTX 3050">
-                     <span class="badge gamer-badge">GAMER</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="imagenes/pc ryzen 5 rtx30501.jpg" alt="PC Gamer AMD Ryzen 5 con RTX 3050" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">PC Gamer AMD Ryzen 5, RTX 3050, 16GB RAM</a></h3>
-                            <p class="product-subtitle">Computadora de escritorio ensamblada para gaming, con gráficos NVIDIA RTX.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/3599</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="pc-gamer-amd">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "pc-gamer-amd", "title": "PC Gamer AMD Ryzen 5, RTX 3050, 16GB RAM", "price": 3599, "img": "imagenes/pc ryzen 5 rtx3050.jpg", "description": "Potente PC gamer con procesador AMD Ryzen 5 5600G, tarjeta gráfica NVIDIA GeForce RTX 3050, 16GB RAM DDR4 y SSD de 500GB.", "specs": ["CPU: AMD Ryzen 5 5600G", "GPU: NVIDIA RTX 3050 8GB", "RAM: 16GB DDR4 3200MHz", "Almacenamiento: 500GB SSD NVMe", "Fuente: 600W 80+ Bronze"], "thumbnails": ["/api/placeholder/80/80?text=PC+Gamer+1","/api/placeholder/80/80?text=PC+Gamer+2"]}</script>
-                 </article>
-                  <article class="product-card" data-product-id="celular-xiaomi-12" data-category="celular smartphone" data-brand="Xiaomi" data-price="1899" data-name="Celular Xiaomi 12">
-                     <a href="#" class="product-image-link view-details-btn"> <img src="imagenes/xiomi 12 128.jpg" alt="Celular Xiaomi 12 128GB" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Celular Xiaomi 12 128GB / 8GB RAM</a></h3>
-                            <p class="product-subtitle">Smartphone de gama alta con excelente cámara y pantalla AMOLED fluida.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/1899</span> <span class="old-price">S/2199</span></div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="celular-xiaomi-12">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "celular-xiaomi-12", "title": "Celular Xiaomi 12 128GB / 8GB RAM", "price": 1899, "oldPrice": 2199, "img": "/api/placeholder/400/320?text=Xiaomi+12", "description": "Xiaomi 12 con pantalla AMOLED de 120Hz, procesador Snapdragon potente, cámara principal de 50MP y carga rápida.", "specs": ["Pantalla: 6.28\" AMOLED 120Hz", "Procesador: Snapdragon 8 Gen 1", "RAM: 8GB", "Almacenamiento: 128GB", "Cámara: 50MP + 13MP + 5MP", "Batería: 4500mAh"], "thumbnails": ["/api/placeholder/80/80?text=Xiaomi+1","/api/placeholder/80/80?text=Xiaomi+2"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="cam-bala-ip" data-category="camaras ip" data-brand="Dahua" data-price="259" data-name="Cámara IP Bala 2MP Exterior Dahua">
-                     <a href="#" class="product-image-link view-details-btn"> <img src="imagenes/cam dahua.jpg" alt="Cámara IP Bala 2MP Exterior" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Cámara IP Bala 2MP Exterior Dahua</a></h3>
-                            <p class="product-subtitle">Cámara de red para exteriores resistente, con calidad de imagen Full HD y PoE.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/259</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="cam-bala-ip">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "cam-bala-ip", "title": "Cámara IP Bala 2MP Exterior Dahua", "price": 259, "img": "/api/placeholder/400/320?text=Cam+Bala+IP", "description": "Cámara IP tipo bala Full HD 1080p para exteriores (IP67), con visión nocturna IR 30m y alimentación PoE.", "specs": ["Resolución: 2MP (1920x1080)", "Lente: 2.8mm", "Visión IR: 30m", "Protección: IP67", "Conexión: RJ45 (PoE)"], "thumbnails": ["/api/placeholder/80/80?text=Cam+Bala+IP"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="servicio-tecnico-pc" data-category="servicios" data-brand="Matrix" data-price="99" data-name="Servicio Técnico PC Laptop">
-                     <span class="badge service-badge">SERVICIO</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="/api/placeholder/300/200?text=Servicio+Tecnico" alt="Servicio Técnico PC/Laptop" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Servicio Técnico PC / Laptop</a></h3>
-                            <p class="product-subtitle">Diagnóstico y mantenimiento profesional para tu computadora o portátil.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">Desde S/99</span> </div> </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button reserve-btn" data-product-id="servicio-tecnico-pc">Consultar</button> </div>
-                     <script type="application/json" class="product-data">{"id": "servicio-tecnico-pc", "title": "Servicio Técnico PC / Laptop", "price": 99, "isService": true, "img": "/api/placeholder/400/320?text=Servicio+Tecnico", "description": "Ofrecemos diagnóstico, reparación de hardware, limpieza interna, formateo, instalación de software y optimización de rendimiento para PCs y Laptops.", "specs": ["Tipo: Servicio", "Alcance: Diagnóstico, Reparación, Mantenimiento", "Equipo: PC / Laptop", "Precio: Desde S/99 (Varía según servicio)"], "thumbnails": ["/api/placeholder/80/80?text=Servicio+PC"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="teclado-mecanico-rgb" data-category="gamer accesorios" data-brand="HyperX" data-price="349" data-name="Teclado Mecánico Gamer HyperX Alloy Origins Core RGB">
-                     <span class="badge gamer-badge">GAMER</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="/api/placeholder/300/200?text=Teclado+HyperX" alt="Teclado Mecánico Gamer HyperX Alloy Origins Core RGB" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Teclado Mecánico Gamer HyperX Alloy Origins Core RGB</a></h3>
-                            <p class="product-subtitle">Diseño TKL compacto, switches HyperX Red (lineales) e iluminación RGB radiante.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/349</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="teclado-mecanico-rgb">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "teclado-mecanico-rgb", "title": "Teclado Mecánico Gamer HyperX Alloy Origins Core RGB", "price": 349, "img": "/api/placeholder/400/320?text=Teclado+HyperX", "description": "Teclado mecánico TKL (sin pad numérico) con cuerpo de aluminio, switches mecánicos HyperX Red, N-Key Rollover y efectos de iluminación RGB personalizables.", "specs": ["Formato: TKL (Tenkeyless)", "Switches: HyperX Red (Lineal)", "Iluminación: RGB por tecla", "Material: Aluminio", "Conexión: USB-C Desmontable"], "thumbnails": ["/api/placeholder/80/80?text=Alloy+1","/api/placeholder/80/80?text=Alloy+2"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="monitor-curvo-samsung" data-category="gamer accesorios monitor" data-brand="Samsung" data-price="989" data-name="Monitor Curvo Samsung Odyssey G5 27">
-                     <span class="badge gamer-badge">GAMER</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="/api/placeholder/300/200?text=Monitor+Curvo+G5" alt="Monitor Curvo Gamer Samsung Odyssey G5 27 pulgadas QHD 144Hz" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Monitor Curvo Gamer Samsung Odyssey G5 27" QHD 144Hz</a></h3>
-                            <p class="product-subtitle">Inmersión total con curvatura 1000R, resolución QHD y tasa de refresco de 144Hz.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/989</span> <span class="old-price">S/1199</span></div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="monitor-curvo-samsung">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "monitor-curvo-samsung", "title": "Monitor Curvo Gamer Samsung Odyssey G5 27\" QHD 144Hz", "price": 989, "oldPrice": 1199, "img": "/api/placeholder/400/320?text=Monitor+Curvo+G5", "description": "Monitor gaming de 27 pulgadas con panel VA curvo (1000R), resolución QHD (2560x1440), 144Hz de tasa de refresco, 1ms de tiempo de respuesta y AMD FreeSync Premium.", "specs": ["Tamaño: 27 pulgadas", "Panel: VA Curvo (1000R)", "Resolución: QHD (2560x1440)", "Refresco: 144Hz", "Tiempo Respuesta: 1ms (MPRT)", "Tecnología: FreeSync Premium"], "thumbnails": ["/api/placeholder/80/80?text=G5+Monitor+1","/api/placeholder/80/80?text=G5+Monitor+2"]}</script>
-                 </article>
-                  <article class="product-card" data-product-id="router-tplink-ax10" data-category="accesorios redes" data-brand="TP-Link" data-price="299" data-name="Router TP-Link Archer AX10 Wi-Fi 6">
-                     <a href="#" class="product-image-link view-details-btn"> <img src="/api/placeholder/300/200?text=Router+AX10" alt="Router TP-Link Archer AX10 Wi-Fi 6" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Router TP-Link Archer AX10 Wi-Fi 6 AX1500</a></h3>
-                            <p class="product-subtitle">Experimenta la velocidad y eficiencia de Wi-Fi 6 para conectar más dispositivos.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/299</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="router-tplink-ax10">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "router-tplink-ax10", "title": "Router TP-Link Archer AX10 Wi-Fi 6 AX1500", "price": 299, "img": "/api/placeholder/400/320?text=Router+AX10", "description": "Router de doble banda con tecnología Wi-Fi 6 (802.11ax) para velocidades de hasta 1.5 Gbps, mayor capacidad y menor latencia. Ideal para streaming 4K y juegos online.", "specs": ["Estándar Wi-Fi: Wi-Fi 6 (802.11ax)", "Velocidad: AX1500 (1201 Mbps en 5 GHz + 300 Mbps en 2.4 GHz)", "Puertos: 1 WAN Gigabit + 4 LAN Gigabit", "Tecnologías: OFDMA, Beamforming"], "thumbnails": ["/api/placeholder/80/80?text=AX10+1","/api/placeholder/80/80?text=AX10+2"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="webcam-logitech-c920" data-category="accesorios camaras" data-brand="Logitech" data-price="289" data-name="Webcam Logitech C920s Pro HD">
-                     <a href="#" class="product-image-link view-details-btn"> <img src="/api/placeholder/300/200?text=Webcam+C920s" alt="Webcam Logitech C920s Pro HD" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Webcam Logitech C920s Pro HD</a></h3>
-                            <p class="product-subtitle">Videollamadas Full HD 1080p nítidas y fluidas, con tapa de privacidad integrada.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/289</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="webcam-logitech-c920">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "webcam-logitech-c920", "title": "Webcam Logitech C920s Pro HD", "price": 289, "img": "/api/placeholder/400/320?text=Webcam+C920s", "description": "Webcam Full HD 1080p a 30 fps con corrección de iluminación automática HD y dos micrófonos para sonido estéreo claro. Incluye tapa de obturador.", "specs": ["Resolución: Full HD 1080p / 30fps", "Enfoque: Automático", "Campo Visual: 78°", "Micrófonos: Estéreo Integrados", "Extra: Tapa de Privacidad"], "thumbnails": ["/api/placeholder/80/80?text=C920s+1"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="celular-samsung-a54" data-category="celular smartphone" data-brand="Samsung" data-price="1549" data-name="Celular Samsung Galaxy A54 5G">
-                     <span class="badge new-badge">NUEVO</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="/api/placeholder/300/200?text=Samsung+A54" alt="Celular Samsung Galaxy A54 5G 128GB" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Celular Samsung Galaxy A54 5G 128GB</a></h3>
-                            <p class="product-subtitle">Diseño elegante, pantalla Super AMOLED 120Hz y cámara versátil de 50MP.</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">S/1549</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button add-cart-btn" data-product-id="celular-samsung-a54">Añadir</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "celular-samsung-a54", "title": "Celular Samsung Galaxy A54 5G 128GB", "price": 1549, "img": "/api/placeholder/400/320?text=Samsung+A54", "description": "Smartphone Galaxy A54 con conectividad 5G, pantalla Super AMOLED de 6.4 pulgadas a 120Hz, 8GB RAM, 128GB almacenamiento y cámara principal de 50MP con OIS.", "specs": ["Pantalla: 6.4\" Super AMOLED 120Hz", "Procesador: Exynos 1380", "RAM: 8GB", "Almacenamiento: 128GB (expandible)", "Cámara: 50MP (OIS) + 12MP + 5MP", "Batería: 5000mAh"], "thumbnails": ["/api/placeholder/80/80?text=A54+1","/api/placeholder/80/80?text=A54+2"]}</script>
-                 </article>
-                 <article class="product-card" data-product-id="servicio-instalacion-camaras" data-category="servicios instalacion" data-brand="Matrix" data-price="249" data-name="Servicio Instalación Cámaras Seguridad">
-                     <span class="badge service-badge">SERVICIO</span>
-                     <a href="#" class="product-image-link view-details-btn"> <img src="/api/placeholder/300/200?text=Instalacion+Cam" alt="Servicio Instalación Cámaras Seguridad" loading="lazy"> </a>
-                     <div class="product-card-info">
-                         <div>
-                            <h3 class="product-title"><a href="#" class="view-details-btn">Servicio Instalación Cámaras Seguridad</a></h3>
-                            <p class="product-subtitle">Instalación profesional de tu kit de cámaras de seguridad (hasta 4 cámaras).</p>
-                         </div>
-                         <div class="product-price-container"> <span class="product-price">Desde S/249</span> </div>
-                     </div>
-                     <div class="product-actions">
-                          <button class="action-button view-details-btn">Ver Detalles</button>
-                          <button class="action-button reserve-btn" data-product-id="servicio-instalacion-camaras">Consultar</button>
-                     </div>
-                     <script type="application/json" class="product-data">{"id": "servicio-instalacion-camaras", "title": "Servicio Instalación Cámaras Seguridad", "price": 249, "isService": true, "img": "/api/placeholder/400/320?text=Instalacion+Cam", "description": "Servicio de instalación y configuración básica para kits de videovigilancia (DVR/NVR + hasta 4 cámaras). Incluye montaje, cableado (hasta 20m por cámara) y configuración inicial.", "specs": ["Tipo: Servicio", "Alcance: Instalación y Configuración", "Equipo: Kit CCTV (hasta 4 cámaras)", "Precio: Desde S/249 (No incluye materiales adicionales)"], "thumbnails": ["/api/placeholder/80/80?text=Inst+Cam+Serv"]}</script>
-                 </article>
-             </div>
-        </section>
-
-        <section class="sale-countdown-section container">
-            <h3>¡Últimas horas de Ofertas Cyber!</h3>
-             <div class="countdown-timer" id="countdown-timer-container">
-                <div class="time-block"><span class="time-value" data-unit="days">00</span><span class="time-label">Días</span></div>
-                 <div class="time-block"><span class="time-value" data-unit="hours">00</span><span class="time-label">Horas</span></div>
-                 <div class="time-block"><span class="time-value" data-unit="minutes">00</span><span class="time-label">Min</span></div>
-                 <div class="time-block"><span class="time-value" data-unit="seconds">00</span><span class="time-label">Seg</span></div>
-             </div>
-        </section>
-
-        <section id="servicios" class="services-section"> <div class="container">
-             <h2 class="section-title">Nuestros Servicios Adicionales</h2>
-              <div class="services-grid">
-                    <div class="service-card"> <div class="service-icon">🔧</div> <h3 class="service-title">Ensamblaje de PCs</h3> <p class="service-desc">Armamos la PC de tus sueños con los componentes que elijas.</p> </div>
-                     <div class="service-card"> <div class="service-icon">🛡️</div> <h3 class="service-title">Recuperación de Datos</h3> <p class="service-desc">Intentamos recuperar información valiosa de discos dañados.</p> </div>
-                     <div class="service-card"> <div class="service-icon">📶</div> <h3 class="service-title">Instalación de Redes</h3> <p class="service-desc">Configuramos redes cableadas y WiFi para hogar y oficina.</p> </div>
-                     <div class="service-card"> <div class="service-icon">💡</div> <h3 class="service-title">Asesoría Personalizada</h3> <p class="service-desc">Te ayudamos a encontrar la tecnología perfecta para ti.</p> </div>
-              </div>
-        </div> </section>
-
-        <section class="brands-section"> <div class="container">
-             <h2 class="section-title">Trabajamos con las Mejores Marcas</h2>
-              <div class="brand-logos">
-                    <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=HP" alt="HP Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=Lenovo" alt="Lenovo Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=Asus" alt="Asus Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=Intel" alt="Intel Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=AMD" alt="AMD Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=Hikvision" alt="Hikvision Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=Xiaomi" alt="Xiaomi Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=Kingston" alt="Kingston Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=Logitech" alt="Logitech Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=Samsung" alt="Samsung Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=TP-Link" alt="TP-Link Logo"></div>
-                     <div class="brand-logo-item"><img src="/api/placeholder/140/70?text=HyperX" alt="HyperX Logo"></div>
-              </div>
-        </div> </section>
-
-    </main>
-
-    <footer class="main-footer">
-        <div class="container">
-            <div class="footer-content">
-                 <div class="footer-column">
-                    <h3>Institucional</h3>
-                    <ul class="footer-menu">
-                        <li><a href="/nosotros">Sobre Nosotros</a></li>
-                        <li><a href="/tiendas">Nuestras Tiendas</a></li>
-                        <li><a href="/trabaja-con-nosotros">Trabaja con Nosotros</a></li>
-                        <li><a href="/terminos-y-condiciones">Términos y Condiciones</a></li>
-                        <li><a href="/politica-privacidad">Política de Privacidad</a></li>
-                    </ul>
-                 </div>
-                  <div class="footer-column">
-                    <h3>Atención al Cliente</h3>
-                    <ul class="footer-menu">
-                        <li><a href="/contacto">Contacto</a></li>
-                        <li><a href="/preguntas-frecuentes">Preguntas Frecuentes (FAQ)</a></li>
-                        <li><a href="/como-comprar">Cómo Comprar</a></li>
-                        <li><a href="/envios">Envíos y Entregas</a></li>
-                        <li><a href="/garantias">Garantías y Devoluciones</a></li>
-                    </ul>
-                 </div>
-                  <div class="footer-column">
-                    <h3>Mi Cuenta</h3>
-                    <ul class="footer-menu">
-                        <li><a href="/pedidos">Mis Pedidos</a></li>
-                        <li><a href="/deseos">Lista de Deseos</a></li>
-                    </ul>
-                 </div>
-                  <div class="footer-column">
-                    <h3>Contacto</h3>
-                    <address>
-                        Av. Garcilaso de la Vega 1348,<br>
-                        Tienda 1A-123, CyberPlaza,<br>
-                        Lima, Lima 15001, Perú<br>
-                        Tel: +51 1 456 7890<br> Email: ventas@matrix.com.pe
-                    </address>
-                    <div class="social-icons">
-                         <a href="#" target="_blank" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v2.385z"/></svg></a>
-                         <a href="#" target="_blank" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-                         <a href="https://wa.me/5114567890?text=Hola%2C%20necesito%20ayuda." target="_blank" aria-label="Whatsapp"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
-                    </div>
-                 </div>
-                 </div>
-             <div class="footer-bottom">
-                &copy; 2025 Matrix Tecnología. Todos los derechos reservados. </div>
-         </div>
-    </footer>
-
-    <div class="modal-overlay" id="productModalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
-        <div class="modal-content">
-            <button class="modal-close-btn" aria-label="Cerrar">&times;</button> <div class="modal-left">
-                <div class="modal-images">
-                    <div class="modal-main-img-container"><img id="modalMainImg" src="" alt="Imagen principal del producto"></div>
-                    <div class="modal-thumbnails" id="modalThumbnails"></div>
-                </div>
-            </div>
-            <div class="modal-right">
-                 <h2 class="modal-title" id="modalTitle"></h2>
-                 <div class="modal-price-container"><span class="modal-price" id="modalPrice"></span><span class="modal-old-price" id="modalOldPrice"></span></div>
-                 <div class="modal-description" id="modalDescription"></div>
-                 <div class="modal-specs"><h3>Especificaciones:</h3><div id="modalSpecs"></div></div>
-                 <div class="modal-quantity">
-                    <label for="modalQuantityInput" class="quantity-label">Cantidad:</label>
-                    <div class="quantity-control">
-                        <button class="quantity-btn decrease-qty-btn" aria-label="Disminuir cantidad">-</button>
-                        <input type="text" inputmode="numeric" class="quantity-input" id="modalQuantityInput" value="1" min="1" readonly aria-label="Cantidad de producto">
-                        <button class="quantity-btn increase-qty-btn" aria-label="Aumentar cantidad">+</button>
-                    </div>
-                 </div>
-                 <div class="modal-actions">
-                    <button class="modal-action-btn modal-add-to-cart-btn" id="modalAddToCartBtn">AÑADIR AL CARRITO</button>
-                    <button class="modal-action-btn modal-buy-now-btn">COMPRAR AHORA</button>
-                 </div>
-            </div>
-        </div>
-    </div>
-    <div id="productModalOverlay" class="modal-overlay hidden" aria-hidden="true">
-  <div class="modal-content">
-    <button class="modal-close-btn" aria-label="Cerrar">×</button>
-    <!-- contenido del modal aquí -->
+<header class="cabecera" id="cabecera">
+  <a class="logo" href="#inicio" aria-label="Matrix, inicio"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor" stroke="none"><circle cx="3" cy="3" r="2"/><circle cx="3" cy="7.500" r="2"/><circle cx="3" cy="12" r="2"/><circle cx="3" cy="16.500" r="2"/><circle cx="3" cy="21" r="2"/><circle cx="21" cy="3" r="2"/><circle cx="21" cy="7.500" r="2"/><circle cx="21" cy="12" r="2"/><circle cx="21" cy="16.500" r="2"/><circle cx="21" cy="21" r="2"/></g><g class="logo-v" stroke="none"><circle cx="7.500" cy="7.500" r="2"/><circle cx="16.500" cy="7.500" r="2"/><circle cx="12" cy="12" r="2"/></g></svg><span>Matrix</span></a>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#ofertas">Ofertas</a><a href="#catalogo">Catálogo</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a>
+  </nav>
+  <form class="buscador" id="buscador" role="search" autocomplete="off">
+    <svg class="i" aria-hidden="true"><use href="#i-buscar"/></svg>
+    <input id="q" type="search" placeholder="Busca laptops, cámaras, marcas…" aria-label="Buscar productos" role="combobox" aria-expanded="false" aria-controls="sugerencias" aria-autocomplete="list" enterkeyhint="search">
+    <kbd aria-hidden="true">/</kbd>
+    <ul id="sugerencias" role="listbox" aria-label="Sugerencias" hidden></ul>
+  </form>
+  <div class="acciones">
+    <button class="redondo" id="btn-tema" type="button" aria-label="Cambiar entre tema claro y oscuro"><svg class="i sol"><use href="#i-sol"/></svg><svg class="i luna"><use href="#i-luna"/></svg></button>
+    <button class="redondo solo-pc" data-abrir="favoritos" type="button" aria-label="Favoritos"><svg class="i"><use href="#i-corazon"/></svg><b class="cuenta" data-cuenta="fav" hidden></b></button>
+    <button class="redondo solo-pc" data-abrir="carrito" type="button" aria-label="Carrito"><svg class="i"><use href="#i-carrito"/></svg><b class="cuenta" data-cuenta="car" hidden></b></button>
   </div>
+</header>
+
+<main id="inicio">
+  <section class="portada" id="portada" aria-roledescription="carrusel" aria-label="Categorías destacadas">
+    <canvas id="led" aria-hidden="true"></canvas>
+    <div class="vitrina" id="vitrina" aria-hidden="true"></div>
+    <div class="mensaje">
+      <h1 id="p-titulo">Laptops para estudiar, trabajar y jugar</h1>
+      <p id="p-precio"></p>
+      <button class="btn azul" id="p-boton" type="button"><span>Ver laptops</span><svg class="i"><use href="#i-flecha"/></svg></button>
+    </div>
+    <div class="pestanas">
+      <div id="p-tabs"></div>
+      <button class="redondo" id="p-pausa" type="button" aria-label="Pausar la rotación"><svg class="i"><use href="#i-pausa"/></svg></button>
+    </div>
+  </section>
+
+  <section class="banda ofertas" id="ofertas">
+    <div class="titular">
+      <h2>Ofertas destacadas</h2>
+      <div class="reloj" id="reloj" role="timer" hidden><p>Terminan en</p><div id="reloj-led"></div></div>
+    </div>
+    <div class="carril" id="carril" tabindex="0" aria-label="Productos en oferta"></div>
+  </section>
+
+  <section class="banda" id="catalogo">
+    <div class="titular"><h2>Catálogo</h2><p id="conteo" aria-live="polite"></p></div>
+    <div class="chips" id="chips" role="group" aria-label="Categoría"><i class="pildora" aria-hidden="true"></i></div>
+    <div class="filtros">
+      <label class="campo">Marca<select id="f-marca"><option value="">Todas</option></select></label>
+      <label class="campo rango">Hasta <output id="f-precio-v" for="f-precio"></output><input type="range" id="f-precio" step="50"></label>
+      <label class="interruptor"><input type="checkbox" id="f-oferta" role="switch"><i></i>Solo ofertas</label>
+      <label class="campo orden">Ordenar por<select id="f-orden">
+        <option value="">Relevancia</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option><option value="dto">Mayor descuento</option><option value="az">Nombre: A-Z</option></select></label>
+    </div>
+    <div class="activos" id="activos"></div>
+    <div class="rejilla" id="rejilla"></div>
+    <div class="vacio" id="vacio" hidden><canvas id="vacio-led" aria-hidden="true"></canvas><h3>No encontramos nada con esos filtros</h3><p>Quita alguno o pregúntanos: quizá lo tengamos en tienda.</p>
+      <div><button class="btn azul" type="button" data-limpiar>Quitar filtros</button> <a class="btn linea" id="vacio-wa" target="_blank" rel="noopener">Preguntar por WhatsApp</a></div></div>
+    <noscript><p>Activa JavaScript para ver el catálogo, o llámanos al +51 1 456 7890.</p></noscript>
+  </section>
+
+  <section class="banda servicios" id="servicios">
+    <h2>Servicios</h2>
+    <div class="taller">
+      <div class="lista-serv" id="lista-serv" role="radiogroup" aria-label="Tipo de servicio"></div>
+      <form class="solicitud" id="solicitud">
+        <h3 id="s-nombre"></h3>
+        <p id="s-texto"></p>
+        <label>Cuéntanos qué necesitas<textarea id="s-detalle" rows="4" maxlength="400"></textarea></label>
+        <label>Tu nombre (opcional)<input id="s-quien" autocomplete="given-name" maxlength="60"></label>
+        <button class="btn azul" type="submit"><svg class="i"><use href="#i-wa"/></svg>Consultar por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="banda" id="marcas">
+    <h2>Marcas con las que trabajamos</h2>
+    <div class="marcas" id="lista-marcas"></div>
+  </section>
+</main>
+
+<footer class="banda pie" id="contacto">
+  <div class="pie-grid">
+    <div><h2>Visítanos en CyberPlaza</h2>
+      <a class="btn azul" id="c-mapa" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Cómo llegar</a></div>
+    <address>
+      <p><svg class="i"><use href="#i-pin"/></svg><span id="c-dir"></span></p>
+      <p><svg class="i"><use href="#i-tel"/></svg><a id="c-tel"></a></p>
+      <p><svg class="i"><use href="#i-correo"/></svg><a id="c-mail"></a><button class="copiar" id="c-copiar" type="button" aria-label="Copiar correo"><svg class="i"><use href="#i-copiar"/></svg></button></p>
+      <p><svg class="i"><use href="#i-wa"/></svg><a id="c-wa" target="_blank" rel="noopener">Escribir por WhatsApp</a></p>
+    </address>
+  </div>
+  <p class="legal">© <span id="anio">2026</span> Matrix Tecnología. Precios en soles.</p>
+</footer>
+
+<nav class="barra" aria-label="Accesos rápidos">
+  <a href="#ofertas"><svg class="i"><use href="#i-etiqueta"/></svg>Ofertas</a>
+  <a href="#catalogo"><svg class="i"><use href="#i-rejilla"/></svg>Catálogo</a>
+  <button type="button" data-abrir="favoritos"><svg class="i"><use href="#i-corazon"/></svg>Favoritos<b class="cuenta" data-cuenta="fav" hidden></b></button>
+  <button type="button" data-abrir="carrito"><svg class="i"><use href="#i-carrito"/></svg>Carrito<b class="cuenta" data-cuenta="car" hidden></b></button>
+</nav>
+<a class="flotante" id="flotante" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg class="i"><use href="#i-wa"/></svg></a>
+
+<div class="bandeja" id="bandeja" hidden>
+  <div id="bandeja-items"></div>
+  <button class="btn azul" id="bandeja-ver" type="button">Comparar</button>
+  <button class="redondo" id="bandeja-x" type="button" aria-label="Vaciar comparación"><svg class="i"><use href="#i-cerrar"/></svg></button>
 </div>
-<!-- MODAL DE DETALLES DE PRODUCTO -->
-<div id="productModalOverlay" class="modal-overlay hidden" aria-hidden="true">
-    <div class="modal-content animated faster" role="dialog" aria-modal="true">
-      <button class="modal-close-btn" aria-label="Cerrar">×</button>
-  
-      <h2 id="modalTitle" class="modal-title"></h2>
-  
-      <div class="modal-img-section">
-        <img id="modalMainImg" src="/api/placeholder/400/320?text=Cargando..." alt="Imagen del producto">
-        <ul id="modalThumbnails" class="thumbnail-list"></ul>
-      </div>
-  
-      <p id="modalDescription" class="modal-description"></p>
-  
-      <div id="modalSpecs" class="modal-specs"></div>
-  
-      <div class="modal-price-section">
-        <span id="modalPrice" class="modal-price">S/0.00</span>
-        <span id="modalOldPrice" class="old-price hidden">S/0.00</span>
-      </div>
-  
-      <div class="modal-qty-section">
-        <button class="decrease-qty-btn" aria-label="Disminuir cantidad">−</button>
-        <input id="modalQuantityInput" type="number" min="1" value="1" aria-label="Cantidad">
-        <button class="increase-qty-btn" aria-label="Aumentar cantidad">+</button>
-      </div>
-  
-      <button id="modalAddToCartBtn" class="action-button">AÑADIR AL CARRITO</button>
+
+<dialog class="cajon" id="carrito" aria-labelledby="car-t">
+  <div class="hoja">
+    <div class="tirador"><h2 id="car-t">Tu carrito</h2><button class="redondo" data-cerrar type="button" aria-label="Cerrar"><svg class="i"><use href="#i-cerrar"/></svg></button></div>
+    <div class="lineas" id="car-lineas"></div>
+    <div class="resumen" id="car-resumen">
+      <fieldset class="segmento"><legend>Entrega</legend>
+        <label><input type="radio" name="entrega" value="Recojo en tienda" checked><span>Recojo en tienda</span></label>
+        <label><input type="radio" name="entrega" value="Coordinar envío"><span>Coordinar envío</span></label></fieldset>
+      <p class="ahorro" id="car-ahorro"></p>
+      <p class="total"><span>Total</span><strong id="car-total">S/ 0</strong></p>
+      <button class="btn azul ancho" id="car-pedir" type="button"><svg class="i"><use href="#i-wa"/></svg>Enviar pedido por WhatsApp</button>
+      <small>No se cobra nada aquí: confirmamos stock y pago contigo por chat.</small>
     </div>
   </div>
+</dialog>
 
-    <a href="https://wa.me/5114567890?text=Hola%2C%20necesito%20ayuda%20con%20un%20producto." target="_blank" class="whatsapp-float" aria-label="Contactar por WhatsApp">
-      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-    </a>
-    <div class="notification-container" id="notification-container" aria-live="assertive"></div>
+<dialog class="cajon" id="favoritos" aria-labelledby="fav-t">
+  <div class="hoja">
+    <div class="tirador"><h2 id="fav-t">Favoritos</h2><button class="redondo" data-cerrar type="button" aria-label="Cerrar"><svg class="i"><use href="#i-cerrar"/></svg></button></div>
+    <div class="lineas" id="fav-lineas"></div>
+  </div>
+</dialog>
 
-    <script src="script.js" defer></script> </body>
+<dialog class="ficha" id="ficha" aria-labelledby="ficha-t"><div class="hoja" id="ficha-c"></div></dialog>
+
+<dialog class="ficha comparador" id="comparador" aria-labelledby="cmp-t">
+  <div class="hoja"><button class="redondo cerrar" data-cerrar type="button" aria-label="Cerrar"><svg class="i"><use href="#i-cerrar"/></svg></button>
+    <h2 id="cmp-t">Comparar productos</h2><label class="interruptor"><input type="checkbox" id="cmp-dif" role="switch"><i></i>Solo diferencias</label><div class="tabla" id="cmp-tabla"></div></div>
+</dialog>
+
+<div class="avisos" id="avisos" aria-live="polite"></div>
+
+<script src="productos.js"></script>
+<script src="script.js"></script>
+</body>
 </html>
